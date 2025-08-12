@@ -1,0 +1,12 @@
+
+body { font-family: Arial, sans-serif; background: #0b1220; color: #e5e7eb; margin: 0; }
+.container { max-width: 800px; margin: auto; padding: 1rem; }
+.header { background: #111827; padding: 1rem 0; border-bottom: 1px solid #1f2937; }
+.nav { display: flex; justify-content: space-between; align-items: center; }
+.nav a { color: #e5e7eb; margin-left: 1rem; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.logo { width: 20px; height: 20px; border: 2px solid #22d3ee; display: inline-block; }
+.hero { padding: 2rem 0; }
+.post-list { display: grid; gap: 1rem; }
+.card { background: #111827; padding: 1rem; border-radius: 8px; }
+footer { text-align: center; padding: 1rem; border-top: 1px solid #1f2937; margin-top: 2rem; color: #9ca3af; }
